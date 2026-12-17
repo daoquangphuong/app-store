@@ -523,7 +523,7 @@ window.addEventListener('free4talk:ready', event => {
 free4Talk.sendReady();
 ```
 
-The example uses `free4Talk` as an illustrative SDK instance. Developers implementing the protocol directly can send and receive the corresponding `postMessage` commands instead.
+The example uses `free4Talk` as an illustrative SDK instance ([Free4Talk SDK Reference](https://github.com/daoquangphuong/app-store/blob/main/src/apps/demo/assets/free4talk.js)). Developers implementing the protocol directly can send and receive the corresponding `postMessage` commands instead.
 
 ## 9. Security Requirements
 
