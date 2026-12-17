@@ -108,6 +108,10 @@ const handleSendMessage = type => {
     setError('Error: To is required');
     return;
   }
+  if(to.indexOf(MAIN_STATE.me.id) > -1){
+    setError('Error: Cannot send message to yourself');
+    return;
+  }
   if (!message) {
     setError('Error: Message is required');
     return;
@@ -143,8 +147,8 @@ document.querySelector('#render-avatar').addEventListener('click', () => {
   document.querySelector('#avatar').textContent = '';
   const id = document.querySelector('#id').value;
   const clientIframe = free4Talk.createClientIframe('avatar', id, {
-    width: '96px',
-    height: '96px',
+    width: '48px',
+    height: '48px',
   });
   document.querySelector('#avatar').append(clientIframe);
 });
