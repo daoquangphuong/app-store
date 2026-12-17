@@ -146,5 +146,5 @@ document.querySelector('#render-avatar').addEventListener('click', () => {
     width: '96px',
     height: '96px',
   });
-  document.querySelector('#name').append(clientIframe);
+  document.querySelector('#avatar').append(clientIframe);
 });
