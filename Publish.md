@@ -177,7 +177,23 @@ After submission:
 
 Submitting a request does not guarantee publication. Free4Talk reserves the right to review and decide which apps can be listed.
 
-## 7. Important Notes
+## 7. App Content Policy
+
+Published apps must not contain, promote, or distribute:
+
+- Copyright-infringing content or materials used without proper authorization.
+- Inappropriate, offensive, hateful, harassing, or discriminatory content.
+- Sexual, pornographic, or adult (18+) content.
+- Malicious code, malware, phishing, scams, or deceptive functionality.
+- Illegal content, activities, or anything that may harm users.
+
+Developers are responsible for ensuring that their apps and all included content comply with applicable laws and these guidelines.
+
+Free4Talk reserves the right to reject, remove, or disable any app that violates this policy, without prior notice.
+
+This policy applies to all published apps, including their content, features, and external resources.
+
+## 8. Important Notes
 
 - Your GitHub repository must remain public and accessible.
 - Your GitHub Pages deployment must remain active.
