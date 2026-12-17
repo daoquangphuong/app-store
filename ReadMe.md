@@ -45,6 +45,8 @@ A sample app named **Demo** is already available in the developer environment.
 
 You can use it as a reference to understand how the External App works.
 
+You can find the [Demo Source Here](./src/apps/demo).
+
 ## 5. Developer Documentation
 
 Additional documentation is available to help you build and publish your app:
