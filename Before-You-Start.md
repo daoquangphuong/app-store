@@ -188,7 +188,7 @@ All applications must remain free and respect users' privacy.
 
 Before submitting your application to the Free4Talk App Store, make sure that:
 
-- Your application follows the External App Integration Protocol.
+- Your application follows the **[External App Integration Protocol](./Integration-Protocol.md)**.
 - You do not collect or track users' personal information.
 - You do not implement prohibited external authentication systems.
 - Your application does not contain advertisements or monetization.
