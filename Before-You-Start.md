@@ -132,7 +132,7 @@ If your application needs to transfer large amounts of data, implement your own 
 
 ## 6. Application Lifecycle & OWNER
 
-External Apps use participant roles such as `OWNER` and `JOINER`.
+External Apps use participant roles such as `OWNER` and `GUEST`.
 
 The OWNER is responsible for opening the application session and maintaining its shared state.
 
