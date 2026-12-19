@@ -49,12 +49,13 @@ You can find the [Demo Source Here](./src/apps/demo).
 
 ## 5. Developer Documentation
 
-Additional documentation is available to help you build and publish your app:
+The following documents will help you understand, develop, and publish your External App:
 
-- **[Document](./Document.md)** – Learn how External Apps communicate with Free4Talk, use `postMessage`, and render participant profiles.
+- **[Before You Start](./Before-You-Start.md)** – Learn about important limitations, privacy requirements, supported features, and policies before starting development.
+- **[Integration Protocol](./Integration-Protocol.md)** – Learn how External Apps communicate with Free4Talk using postMessage, handle participants, and render participant profiles.
 - **[How to Publish App](./Publish.md)** – Learn the hosting requirements and how to submit your app for publication.
 
-Please read both documents before submitting your app.
+Please read all three documents before starting development and submitting your app for publication.
 
 ---
 
