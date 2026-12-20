@@ -39,14 +39,14 @@ You can organize additional files and assets as needed.
 
 Prepare the following information before submitting your publishing request:
 
-| Field | Description | Requirement |
-|---|---|---|
-| App Name | The name displayed in the Free4Talk External App Store. | Required, maximum 20 characters |
-| App Description | A short description explaining what your app does. | Required, maximum 150 characters |
-| GitHub Username | Your GitHub account username. | Required |
-| GitHub Repository | The name of your public GitHub repository containing the app. | Required |
-| App Path | The path to your app directory within the repository. This directory must contain `index.html` and `icon.png`. | Required |
-| Contact Email | An email address that Free4Talk can use to contact you about your app. | Required |
+| Field | Description                                                                                                                                              | Requirement |
+|---|----------------------------------------------------------------------------------------------------------------------------------------------------------|---|
+| App Name | The name displayed in the Free4Talk External App Store.                                                                                                  | Required, maximum 20 characters |
+| App Description | A short description explaining what your app does.                                                                                                       | Required, maximum 150 characters |
+| GitHub Username | Your GitHub account username.                                                                                                                            | Required |
+| GitHub Repository | The name of your public GitHub repository containing the app.                                                                                            | Required |
+| App Path | The path to your app directory within the repository. This directory must contain `index.html` and `icon.png`.                                           | Required |
+| Contact Email | An email address used by the Free4Talk team to contact you about your app. This email address will not be publicly displayed or shared with other users. | Required |
 
 **Example:**
 
