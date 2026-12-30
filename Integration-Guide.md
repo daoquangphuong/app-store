@@ -124,7 +124,7 @@ Free4Talk does not automatically transfer ownership when the OWNER leaves. Your 
 
 `PARTICIPANT_LIST` only includes participants who have opened your app and successfully sent `CMD=READY`.
 
-It does not represent everyone in the voice room.
+It does not represent everyone in the room.
 
 Participants are removed from the list when they close the app.
 
