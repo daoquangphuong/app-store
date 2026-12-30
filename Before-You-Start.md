@@ -163,6 +163,17 @@ External Apps must not:
 - Fingerprint users or collect device information for tracking purposes.
 - Access personal information that Free4Talk does not explicitly provide through its integration API.
 
+### Shared Room & Multi-User Interaction
+
+Free4Talk External Apps are designed for collaborative experiences.
+
+All applications must:
+- Support meaningful interaction between multiple human participants.
+- Synchronize shared application states and user actions between participants in real time.
+- Not function solely as isolated, single-user applications without meaningful interaction with other participants.
+
+Simply sending `CMD=READY`, automatically running an application, or supporting interactions only with AI does not satisfy these requirements.
+
 ### Security
 
 External Apps must not:
