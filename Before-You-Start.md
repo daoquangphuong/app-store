@@ -15,7 +15,7 @@ External Apps must provide meaningful interaction between real users in the same
 
 - Support real-time interaction and synchronization between participants.
 - Apps that only run automatically, work independently, or interact only with AI do not meet the requirements.
-- Simply sending `READY` and starting an app is not sufficient.
+- Simply sending `CMD=READY` and starting an app is not sufficient.
 
 ## 3. Monetization
 
