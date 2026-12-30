@@ -25,13 +25,25 @@ External Apps must remain non-commercial.
 - No paid features, subscriptions, virtual items, gifts, or payment pages.
 - No direct or indirect monetization.
 
-## 4. Security & Performance
+## 4. Content & Safety
+
+External Apps must not contain or promote:
+
+- Copyright-infringing content or materials used without authorization.
+- Inappropriate, offensive, hateful, harassing, or discriminatory content.
+- Sexual, pornographic, or adult (18+) content.
+- Malware, phishing, scams, or other malicious or deceptive functionality.
+- Illegal activities or content that may harm users.
+
+Developers are responsible for ensuring their apps and all included content comply with applicable laws and these guidelines.
+
+## 5. Security & Performance
 
 - Do not bypass Free4Talk security restrictions or access unauthorized data.
 - Do not request sensitive credentials or implement deceptive interfaces.
 - Avoid excessive messages, unnecessary data transfers, or behavior that could affect room performance.
 
-## 5. Publishing
+## 6. Publishing
 
 Before submitting your app:
 

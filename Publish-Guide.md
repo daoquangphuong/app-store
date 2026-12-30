@@ -9,9 +9,9 @@ To publish an app:
 1. Host your app using GitHub Pages.
 2. Prepare the required files and app information.
 3. Send a publishing request to Free4Talk by email.
-4. Wait for the team to review and publish your app.
+4. Wait for the team to review your app.
 
-Free4Talk will configure the app endpoint and add it to the External App Store.
+Free4Talk will configure the app endpoint and add it to the External App Store if approved.
 
 ## 2. Hosting Requirements
 
@@ -39,13 +39,13 @@ You can organize additional files and assets as needed.
 
 Prepare the following information before submitting your publishing request:
 
-| Field | Description                                                                                                                                              | Requirement |
-|---|----------------------------------------------------------------------------------------------------------------------------------------------------------|---|
-| App Name | The name displayed in the Free4Talk External App Store.                                                                                                  | Required, maximum 20 characters |
-| App Description | A short description explaining what your app does.                                                                                                       | Required, maximum 150 characters |
-| GitHub Username | Your GitHub account username.                                                                                                                            | Required |
-| GitHub Repository | The name of your public GitHub repository containing the app.                                                                                            | Required |
-| App Path | The path to your app directory within the repository. This directory must contain `index.html` and `icon.png`.                                           | Required |
+| Field | Description | Requirement |
+|---|---|---|
+| App Name | The name displayed in the Free4Talk External App Store. | Required, maximum 20 characters |
+| App Description | A short description explaining what your app does. | Required, maximum 150 characters |
+| GitHub Username | Your GitHub account username. | Required |
+| GitHub Repository | The name of your public GitHub repository containing the app. | Required |
+| App Path | The path to your app directory within the repository. This directory must contain `index.html` and `icon.png`. | Required |
 | Contact Email | An email address used by the Free4Talk team to contact you about your app. This email address will not be publicly displayed or shared with other users. | Required |
 
 **Example:**
@@ -109,29 +109,24 @@ After receiving your request, Free4Talk will:
 3. Configure the app endpoint.
 4. Add the app to the External App Store if approved.
 
-Submitting a request does not guarantee publication. Free4Talk reserves the right to approve or reject any app.
+Submitting a request does not guarantee publication.
 
-## 6. App Content Policy
+Free4Talk reserves the right to request changes, reject, suspend, or remove any app that does not meet its requirements.
 
-Published apps must not contain or promote:
+## 6. App Policies
 
-- Copyright-infringing content or materials used without authorization.
-- Inappropriate, offensive, hateful, harassing, or discriminatory content.
-- Sexual, pornographic, or adult (18+) content.
-- Malware, phishing, scams, or other malicious or deceptive functionality.
-- Illegal activities or content that may harm users.
+All submitted and published apps must comply with the [Before You Start](./Before-You-Start.md) guidelines, including its privacy, interaction, monetization, content, and security requirements.
 
-Developers are responsible for ensuring their apps and all included content comply with applicable laws and these guidelines.
+Developers are responsible for ensuring their apps and all included content comply with these guidelines and applicable laws.
 
-Free4Talk may reject, remove, or disable apps that violate this policy without prior notice.
+Free4Talk may reject, suspend, disable, or remove apps that violate these requirements without prior notice.
 
 ## 7. Important Notes
 
 - Keep your GitHub repository public and GitHub Pages enabled.
-- Do not rename or move your app directory after publication without notifying Free4Talk.
+- Notify Free4Talk before changing your repository or app path so the app endpoint can be updated.
 - Do not remove or rename `index.html` or `icon.png`.
-- Contact Free4Talk if you change your repository or app path so the endpoint can be updated.
 - Keep your contact email up to date.
-- Your app must follow the Free4Talk External App Integration Protocol and applicable security requirements.
+- Ensure your app continues to follow the [Integration Guide](./Integration-Guide.md) and applicable security requirements.
 
 Thank you for contributing to the Free4Talk External App ecosystem!
