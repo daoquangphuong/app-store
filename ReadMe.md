@@ -43,7 +43,7 @@ Once you are inside the room:
 
 A sample app named **Demo** is already available in the developer environment.
 
-You can use it as a reference to understand how the External App works.
+You can use it as a reference to understand how External Apps work.
 
 You can find the [Demo Source Here](./src/apps/demo).
 
@@ -52,11 +52,11 @@ You can find the [Demo Source Here](./src/apps/demo).
 The following documents will help you understand, develop, and publish your External App:
 
 - **[Before You Start](./Before-You-Start.md)** – Learn about important limitations, privacy requirements, supported features, and policies before starting development.
-- **[Integration Protocol](./Integration-Protocol.md)** – Learn how External Apps communicate with Free4Talk using postMessage, handle participants, and render participant profiles.
-- **[How to Publish App](./Publish.md)** – Learn the hosting requirements and how to submit your app for publication.
+- **[Integration Guide](./Integration-Guide.md)** – Learn how External Apps communicate with Free4Talk using `postMessage`, handle participants, and display participant profiles.
+- **[Publishing Guide](./Publish-Guide.md)** – Learn the hosting requirements and how to submit your app for publication.
 
-Please read all three documents before starting development and submitting your app for publication.
+Please read **[Before You Start](./Before-You-Start.md)** and **[Integration Guide](./Integration-Guide.md)** before development. Refer to **[Publishing Guide](./Publish-Guide.md)** when you are ready to submit your app.
 
 ---
 
-**Note:** Developer Mode is intended for development and testing. Adding an app through **Add New App** does not automatically publish it to the official Free4Talk App Store.
+**Note:** Developer Mode is intended for development and testing only. Apps added through **Add New App** are private developer apps and are not automatically published to the official Free4Talk External App Store. To publish your app, follow the [Publishing Guide](./Publish-Guide.md).
