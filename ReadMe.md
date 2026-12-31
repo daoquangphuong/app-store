@@ -36,8 +36,18 @@ Once you are inside the room:
 
 1. Open **App Store**.
 2. Select **Add New App**.
-3. Follow the instructions to add your app as a developer app.
-4. You can then test your app inside the room.
+3. Enter your app endpoint.
+4. Follow the instructions to add your app as a developer app.
+5. You can then test your app inside the room.
+
+### Supported App Endpoints
+
+Developer Mode only accepts endpoints hosted on **GitHub Pages** or **localhost**.
+
+- **Local development:** Use `localhost`, `127.0.0.1`, or a subdomain of `.localhost`. Both HTTP and HTTPS are supported. Custom ports are allowed.
+- **Production:** Use a GitHub Pages domain such as `https://username.github.io/your-app/`. Both HTTP and HTTPS are supported, but custom ports are not allowed.
+
+Other hosting domains, such as Vercel, Netlify, or ngrok, are not supported.
 
 ## 4. Try the Demo App
 
